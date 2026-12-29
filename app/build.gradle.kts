@@ -71,7 +71,7 @@ dependencies {
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("androidx.biometric:biometric:1.1.0")
 
-    implementation("com.materialkolor:material-kolor:5.0.0")
+    implementation("com.materialkolor:material-kolor:1.6.2")
 
     implementation("com.google.android.gms:play-services-location:21.3.0")
 
